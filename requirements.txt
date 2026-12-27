@@ -1,2 +1,10 @@
 langchain
--e .
+langchain-community
+langchain-openai
+langchain-pinecone
+langchain-huggingface
+sentence-transformers
+pinecone-client
+pypdf
+flask
+python-dotenv
